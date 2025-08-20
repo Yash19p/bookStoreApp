@@ -1,0 +1,55 @@
+[
+    {
+        "id":1,
+        "name":"Stroy Book",
+        "title":"MINDSET",
+        "price":99,
+        "category":"Business",
+        "image": "https://d1csarkz8obe9u.cloudfront.net/posterpreviews/mindset-design-template-6119438d5ec7138c3df15fefd16249ae_screen.jpg?ts=1737467015"
+    },
+
+    {
+        "id":2,
+        "name":"Stroy Book",
+        "title":"LEADERSHIP SKILLS",
+        "price":89,
+        "category":"Free",
+        "image": "https://d1csarkz8obe9u.cloudfront.net/posterpreviews/black-maximalist-leadership-kindle-book-cove-design-template-bb9c3edd4b1aac026e6bcaf849f27e6c_screen.jpg?ts=1716978703"
+    },
+
+    {
+        "id":3,
+        "name":"Stroy Book",
+        "title":"THE POWER OF NETWORKING",
+        "price":94,
+        "category":"Free",
+        "image": "https://d1csarkz8obe9u.cloudfront.net/posterpreviews/white-maximalist-book-cover-kindle-book-cover-design-template-d9ebc102c65e3d02d2a395c240e55d98_screen.jpg?ts=1716978669"
+    },
+    
+    {
+        "id":4,
+        "name":"Stroy Book",
+        "title":"WHITE AFFAIR",
+        "price":78,
+        "category":"Free",
+         "image": "https://d1csarkz8obe9u.cloudfront.net/posterpreviews/white-affair-party-flyer-template-design-b354673168c35af8368759001a01cfac_screen.jpg?ts=1737239766"
+     },
+
+     {
+        "id":5,
+        "name":"Stroy Book",
+        "title":"Will Make A Way In The Windness",
+        "price":80,
+        "category":"Free",
+         "image": "https://d1csarkz8obe9u.cloudfront.net/posterpreviews/white-maximalist-book-cover-kindle-book-cover-design-template-9fb56358b181eba2732210978b9ff5e2_screen.jpg?ts=1717077628"
+     },
+
+     {
+        "id":6,
+        "name":"Stroy Book",
+        "title":"GOD'S WORD",
+        "price":90,
+        "category":"Free",
+        "image": "https://d1csarkz8obe9u.cloudfront.net/posterpreviews/red-joyful-bible-cover-kindle-book-covers-design-template-d183c5deeef394c13a6db859dbc61e31_screen.jpg?ts=1716978655"
+     }
+]
